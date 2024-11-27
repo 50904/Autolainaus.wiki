@@ -30,3 +30,11 @@ Komennolla json.loads() muunnetaan JSON-pohainen data takaisin Python-sanakirjak
 
 Tiedostomoodit
 Kun tiedosto avataan, käyttöjärjestelmälle on kerrottava avataanko se lukutilaan vai kirjoitustilaan. Jos se avataan kirjoitustilaan, käyttöjärjestelmä lukitsee tiedoston muilta käyttäjiltä tai ohjelmilta. Kirjoitustilassa lukitusta ei tehdä, mutta myös lukuoperaation päätyttyä tiedosta kannattaa sulkea. Edellisissä esimerkeissä käytettiin with-rakennetta tiedoston automaattiseen sulkemiseen käsittelyn jälkeen. Avaaminen ja sulkeminen voidaan myös tehdä ilman rakennetta:
+
+```
+# Avataan tiedost settings.txt kirjoitusta varten
+settingFile2 = open('settings.txt', 'wt')
+uudetAsetukset = 'Asetukset\nPalvelin: 10.66.0.3\n'
+settingFile2.write("Tyhjät asetukset:") # Kirjoitetaan uudet tiedot
+settingFile2.close() # Suljettava kirjoituksen jälkeen
+```
