@@ -5,3 +5,13 @@ Virtuaaliympäristön luonnin jälkeen päivitetään pakettienhallintasovellus 
 upgrade pip`
 
 Kun pakettien hallinta on päivitetty asennetaan **PySide6**:n kirjastosta komennolla `pip install PySide6`. Uusien kirjastojen latauksen jälkeen päivitetään `requirements.txt`-tiedosto komennolla `pip freeze > requirements.txt`. Muut sovelluskehittäjät voivat tämän jälkeen päivittää oman repositorionsa riippuvuudet kommennolla `pip install -r requirements.txt`
+
+# Käyttöliittymätiedoston kääntäminen Python-koodiksi
+Visual Studio Code -laajennus **Qt for python** mahdollistaa `.ui`-tiedostojen automaattisen konvertoinnin. Jos laajennus ei käynnisty: 
+
+1. Sulje Visual Studio Code
+2. Avaa se uudelleen
+3. Tallenna ui-tiedosto QtDesignerissa uudelleen. Varmista, että tallennuskansio on VSCodessa projektin juurikansio.
+4. Kuittaa laajennukset ilmoitusikkuna OK-painikkeella.
+
+Jos `_ui.py`-tiedostoa ei muodostu, sen voi myös tehdä kometoriviltä `pyside6-uic tiedosto.ui -o tiedosto_ui.py`, jossa `tiedosto` on Qtdesignerin käyttöliittymätiedosto nimi.
