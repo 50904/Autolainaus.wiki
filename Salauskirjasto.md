@@ -11,4 +11,36 @@ Kirjasto on ulkoinen kirjasto, joka asennetaan kommennolla `pip install cryptogr
 > :bulb: Tavanomaiseen sähköpostin tai tiedostojen salauksen kannattaa käyttää **GPG-WIN**-sovellusta. Sen mukana tulee pdf-ohje, jossa on kerrottu hauskasti erilaisista salaustekniikoista ja niiden toiminnasta. 
 https://www.gpg4win.org/ Mac-käyttäjät löytävät vastaavat työkalut osoitteesta: https://gpgtools.org/
 
+### Fernet-salaus 
+Kirjastossa löytyvästä `fernet`-moduulista löytyy `Fernet`-luokka, jonka avulla voidaan suorittaa salaaminen, salauksen purkaminen sekä luoda oikean mittainen avain. Salaus käyttää tavukoodia (byte), jotta salausavaimen merkit ja salakirjoitettavan tekstin merkit ovat suoraan matemaattisesti yhdistettävissä loogisilla operaatioilla.
+
+Seuraavassa esimerkissä on koodi, joka salakirjoittaa ja purkaa salasanan:
+
+```python
+# KIRJASTOJEN JA MODUULIEN LATAUS
+# -------------------------------
+
+# Fernet
+from cryptography import fernet
+
+# Luodaan oikean mittainen salausavain
+chipherKey = fernet.Fernet.generate_key()
+
+# Määritellään salausalgoritimi käyttämällä luotua avainta
+chipher = fernet.Fernet(chipherKey)
+
+# Määritellään teksti tavuiksi (8 bit)
+plainPassword = b'Q2werty7'
+
+# Suoritetaan salaus
+encryptedPassword = chipher.encrypt(plainPassword)
+
+print('Salatussa muodossa:', encryptedPassword)
+
+# Puretaan salaus ja poistetaan byte code -merkintä merkkijonosta
+decryptedPassword = chipher.decrypt(encryptedPassword).decode()
+
+print('Salaus purettuna salasana on', decryptedPassword)
+```
+
 
