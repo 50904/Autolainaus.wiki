@@ -13,3 +13,16 @@ asetuksetDict = {
 Koodikatkelmassa on joitakin tietokantaan liittyviä asetuksia Python-sanakirjana. Kun tiedot tallennetaan levylle, JSON on kätevä esitystapa. Sanakirja voidaan muuntaa JSON-objektiksi json-kirjaston avulla komennolla asetuksetJson = json.dumps(asetuksetDict).
 
 Levylle kirjoittamisessa kannattaa hyödyntää with-rakennetta. Se huolehtii tiedoston sulkemisesta ja muistin vapauttamisesta tallennusoperaation jälkeen:
+
+```
+# Kirjoitetaan asetukset tiedostoon ja luodaan se tarvittaessa
+with open('asetukset.json','wt') as settingsFile:
+    settingsFile.write(asetuksetJson)
+    print("Asetukset tallennettu")
+...
+# Luetaan asetukset tiedostosta Python-sanakirjaan
+asetuksetDict = {}
+with open('asetukset.json','rt') as settingsFile:
+    rawSettings = settingsFile.read()
+    asetuksetDict = json.loads(rawSettings)
+```
