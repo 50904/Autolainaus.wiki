@@ -38,3 +38,11 @@ uudetAsetukset = 'Asetukset\nPalvelin: 10.66.0.3\n'
 settingFile2.write("Tyhjät asetukset:") # Kirjoitetaan uudet tiedot
 settingFile2.close() # Suljettava kirjoituksen jälkeen
 ```
+
+```
+# Avataan tiedost settings.txt kirjoitusta varten
+settingFile2 = open('settings.txt', 'wt')
+uudetAsetukset = 'Asetukset\nPalvelin: 10.66.0.3\n'
+settingFile2.write("Tyhjät asetukset:") # Kirjoitetaan uudet tiedot
+settingFile2.close() # Suljettava kirjoituksen jälkeen
+```
