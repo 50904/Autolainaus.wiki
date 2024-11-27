@@ -9,6 +9,6 @@ Asymmetrinen salaus taas perustuu funktioihin, joilla ei ole olemassa käänteis
 Kirjasto on ulkoinen kirjasto, joka asennetaan kommennolla `pip install cryptography` ja se kannattaa samantien lisätä `requirements.txt`-tiedostoon. Kirjastossa on **Fernet**-salaus symmetrinen, seim. tallennettavien salasanojen, suojaukseen. Asymmetriseen salaukseen voi käyttää **RSA**-salausta, joka sisältää myös työkalut käyttäjän luotettavaan tunnistamiseen.
 
 > :bulb: Tavanomaiseen sähköpostin tai tiedostojen salauksen kannattaa käyttää **GPG-WIN**-sovellusta. Sen mukana tulee pdf-ohje, jossa on kerrottu hauskasti erilaisista salaustekniikoista ja niiden toiminnasta. 
-https://www.gpg4win.org/
+https://www.gpg4win.org/ Mac-käyttäjät löytävät vastaavat työkalut osoitteesta: https://gpgtools.org/
 
 
