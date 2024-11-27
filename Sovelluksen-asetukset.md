@@ -47,3 +47,18 @@ settingFile2.write("Tyhjät asetukset:") # Kirjoitetaan uudet tiedot
 settingFile2.close() # Suljettava kirjoituksen jälkeen
 ```
 Koodikatkelmassa settings.txt-tiedosto avataan kirjoitustilaan (w). Tiedosto on tekstitiedosto (t). write()-metodilla suoritetaan tiedostoon kirjoittaminen ja jotta tiedostoa voitaisiin käsitellä uudelleen, esim. lukea, tiedosto suljetaan close()-metodilla. Avaus komennossa annettavat tilat ja tiedostomuotojen lyhenteet ilmenevät seuraavasta taulukosta:
+
+```
+<html>
+<body>
+<!--StartFragment-->
+Kirjain | Merkitys
+-- | --
+r | lukutila (read)
+w | kirjoitustila (write)
+a | lisäystila (append)
+
+<!--EndFragment-->
+</body>
+</html>
+```
