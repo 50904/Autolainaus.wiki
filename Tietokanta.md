@@ -7,6 +7,6 @@ Tietokanta koostuu kahdesta pääkäsitteestä `lainaaja` ja `auto`. Välittäv�
 1-moneen-relaatiolla. Käsitemallia luetaan sanallisesti: "Yhdellä lainaajalla on monta lainausta ja autolla on monta lainausta" Lainaustapahtumassa `lainaus` voi olla kerralllaan vain yksi `lainaaja` ja yksi `auto`. 
 
 # Tietokannan hallintojärjestelmä
-Sovelluksen tietokannaksi on ennalta valittu **PostgreAQL**. joka on valmiiksi asennettuna työasemissa. Hallinta tapahtuu **PG-Admin**-ohjelman avulla.
+Sovelluksen tietokannaksi on ennalta valittu **PostgreSQL**. joka on valmiiksi asennettuna työasemissa. Hallinta tapahtuu **PG-Admin**-ohjelman avulla.
 
 > :bulb: opekoneeseen on asennettu myös PostgreSQL versio 17. Se käyttää porttia `5433` ja salasana on se tuttu vakiosalasana.
