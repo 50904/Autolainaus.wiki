@@ -2,3 +2,6 @@
 Tietokannan käsitemalli (ER-kaavio) on seuraava: 
 
 ![AutolainausArchitect](https://github.com/user-attachments/assets/634f7e82-31f1-415c-839b-cc83e702a58c)
+
+Tietokanta koostuu kahdesta pääkäsitteestä `lainaaja` ja `auto`. Välittävänä käsitteenä toimii `lainaus` joka yhdistää käsitteet toisiinsa
+1-moneen-relaatiolla. Käsitemallia luetaan sanallisesti: "Yhdellä lainaajalla on monta lainausta ja autolla on monta lainausta" Lainaustapahtumassa `lainaus` voi olla kerralllaan vain yksi `lainaaja` ja yksi `auto`. 
