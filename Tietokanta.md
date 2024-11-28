@@ -5,3 +5,6 @@ Tietokannan käsitemalli (ER-kaavio) on seuraava:
 
 Tietokanta koostuu kahdesta pääkäsitteestä `lainaaja` ja `auto`. Välittävänä käsitteenä toimii `lainaus` joka yhdistää käsitteet toisiinsa
 1-moneen-relaatiolla. Käsitemallia luetaan sanallisesti: "Yhdellä lainaajalla on monta lainausta ja autolla on monta lainausta" Lainaustapahtumassa `lainaus` voi olla kerralllaan vain yksi `lainaaja` ja yksi `auto`. 
+
+# Tietokannan hallintojärjestelmä
+Sovelluksen tietokannaksi on ennalta valittu **PostgreAQL**. joka on valmiiksi asennettuna työasemissa. Hallinta tapahtuu **PG-Admin**-ohjelman avulla.
