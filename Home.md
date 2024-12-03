@@ -20,6 +20,9 @@ Jos `_ui.py`-tiedostoa ei muodostu, sen voi myös tehdä kometoriviltä `pyside6
 
 Ohjelmisto hyödyntää **PostgreSQL**-tietokantapalvelinta. Siinä on kaksi erillistä sovellusta:
 
+
+![Riippuvuudet-Sovellukset drawio](https://github.com/user-attachments/assets/2c99fd47-f921-491f-be7c-cb96b8e195d7)
+
 1. Opiskelijan sovellus, joka mahdollistaa ainoastaan auton lainaamisen ja palauttamisen. Sen pääikkunan sisältö on määritelty tiedostossa `vechileLending.ui`. Python kielelle käännetty tiedosto on `vechileLending_ui.py ja varsinainen ohjelmatiedosto `vechileLending.py`
 2. Opettajan sovellus, joka mahdollistaa uusien opiskelijoiden ja autojen rekisteröinnin. Pääikkuna on `administrative.ui`. Python kielelle käännetty tiedosto on `administrative_ui.py` ja varsinainen ohjelmatiedosto `administrative.py`.
 
@@ -29,3 +32,8 @@ Lisäksi sovellukset käyttävät yhteisiä moduuleita, jotka ilmenevät seuraav
 |---|---|
 `chipher.py` | moduuli, jonka funktioiden avulla salataan ja puretaan asetustiedostoissa olevat salasanat
 `settings.json` | Tietokantapalvelimen asetukset on tallennettu JSON-objektiin 
+
+Tiedostojen väliset riippuvuudet ilmenevät seuraavasta kaaviosta:
+
+
+![Uploading Riippuvuudet-Moddulit.drawio.png…]()
