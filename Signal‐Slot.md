@@ -25,5 +25,6 @@ def agent(self):
 self.ui.pushButton.clicked.connect(self.updateSomething('value1', 'value2')
 def updateSomething(self, argument1, argument2)
 ```
+Edellisessä esimerkissä anonyymifunktio `lambda` toimii agenttina ja vastaanottaa signaalin lähettämän datan. Vastaanottamisen jälkeen se kutsuu varsinaista slot-metodia ja antaa sille sen vaatimat parametrit.
 
 Runsas välittäjäfunktioiden määritteleminen saattaa hankaloittaa koodin lukemista, jolloin `lamdan` käyttäminen vähentää tarvittavien metodien määrittelyitä:
