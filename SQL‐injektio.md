@@ -1,1 +1,2 @@
 # Tietokannan suojaaminen pahantahtoisilta käyttäjiltä
+Erityisesti selaimella ilman käyttäjän luotettavaa tunnistautumista toimivat sovellukset ovat alttiita erillaisille hyökkäyksille. Yksi yleisimmistä hyökkäyksistä on **SQL-injektio**. Siinä hyökkääjä syöttää käyttöliittymään arvon, joka sisältää SQL-koodia. Jos sovellus on rakennettu huonosti ja sovelluksen käyttöoikeuksia ei ole rajoitettu, seuraukset voivat olla tuhoisia.
