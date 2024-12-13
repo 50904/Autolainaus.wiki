@@ -14,3 +14,37 @@ Koodikatkelmassa on `dbOperations.py`-moduulin koodi, joka välittää virheen p
         except (Exception, psycopg2.Error) as e:
             raise e  
 ```
+
+Pääohjelmassa tietokantamoduulin lähettämään virheilmoitukseen reagoidaan seuraavasti:
+
+```python
+  # Kutsutaan tallennusmetodia
+        try:
+            dbConnection.addToTable(tableName, vehicleDictionary)
+
+        # Virheen tapahtuessa avataan msgBox openWarningt-metodin avulla
+        except Exception as e:
+            self.openWarning('Tallennus ei onnistunut', str(e))
+```
+
+Kun virheilmoitus näytetään käyttäjälle, se pitää muuttaa merkkijonoksi, koska virheilmoituksessa saattaa olla numeroita ja totuusarvoja.
+
+Virheilmoitusdialogin koodi voidaan toteuttaa seuraavasti:
+
+```python
+   # Malli mahdollista virheilmoitusta varten
+    def openWarning(self, title: str, text:str) -> None: 
+        """Opens a message box for errors
+
+        Args:
+            title (str): The title of the message box
+            text (str): Error message
+        """
+        msgBox = QtWidgets.QMessageBox()
+        msgBox.setIcon(QtWidgets.QMessageBox.Critical)
+        msgBox.setWindowTitle(title)
+        msgBox.setText('Tapahtui vakava virhe')
+        msgBox.setDetailedText(text)
+        msgBox.setStandardButtons(QtWidgets.QMessageBox.Ok)
+        msgBox.exec()
+```
