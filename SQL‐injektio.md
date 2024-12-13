@@ -5,6 +5,8 @@ Sovelluskehittäjän ajatus SQL-lauseesta, joilla lisätään rivi asiakas-taulu
 ```sql
 INSERT INTO asiakas (nimi, ika) VALUES ('Jonne Janttari', 17)
 ```
+Pahantahtoinen käyttäjä hyödyntää SQL-injektiota syöttämällä datan lisäksi myös SQL-koodia:
+
 
 ```sql
 -- Tallennetaan asiakkaan tiedot asiakas-tauluun
