@@ -12,3 +12,6 @@ Sovelluksen tietokannaksi on ennalta valittu **PostgreSQL**. joka on valmiiksi a
 > :bulb: opekoneeseen on asennettu myös PostgreSQL versio 17. Se käyttää porttia `5433` ja salasana on se tuttu vakiosalasana.
 
 > :bulb: Jos SQL Power Architect - ohjelma hukkaa tietokanta-ajureita, poista `pl.ini`-tiedosto ja käynnistä ohjelma uudelleen. Tiedosto on käyttäjän profiilipolussa esim `C:\Users\JoonatanPaijo\pl.ini`. Polkumääritys löytyy ohjelman valikosta: `File - user Preferences - General`
+
+# Moduuli tietokannan käsittelyyn
+Autolainaussovellusta varten on tehty moduuli `dbOperation.py`, joka mahdollistaa sovelluksen vaatimien tietokantaoperaatioiden tekemisen
