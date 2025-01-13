@@ -37,4 +37,4 @@ Tiedostojen väliset riippuvuudet ilmenevät seuraavasta kaaviosta:
 
 
 
-![Riippuvuudet-Moddulit drawio](https://github.com/user-attachments/assets/71200896-e361-4fec-b26c-6fbab62dd6a8)
+![Riippuvuudet-Moddulit drawio](https://github.com/user-attachments/assets/30e8811c-9c93-4d4d-83c6-b283536e9c09)
