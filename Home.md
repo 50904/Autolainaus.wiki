@@ -35,6 +35,7 @@ Lisäksi sovellukset käyttävät yhteisiä moduuleita, jotka ilmenevät seuraav
 
 Tiedostojen väliset riippuvuudet ilmenevät seuraavasta kaaviosta:
 
+![Riippuvuudet-Moddulit drawio](https://github.com/user-attachments/assets/5b9fb748-0bd5-41d7-8a22-5bcaf39c3af7)
 
 
-![Riippuvuudet-Moddulit drawio](https://github.com/user-attachments/assets/30e8811c-9c93-4d4d-83c6-b283536e9c09)
+
