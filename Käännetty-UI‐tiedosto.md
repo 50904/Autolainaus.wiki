@@ -55,9 +55,6 @@ Kun käyttäjä painaa hiiren painikkeita tai käyttää näppäimistöä syntyy
 
         
         
-        # Kun Vaara-painikkeita on klikattu, kutsutaan openWarning-metodia
-        self.ui.varoitaPushButton.clicked.connect(self.openWarning)
-        
         # OHJELMOIDUT SLOTIT
         # ------------------
 
