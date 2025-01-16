@@ -1,6 +1,6 @@
 # Python-kielelle käännetty UI-tiedosto
 
-```
+```python
 
 # PYSIDE6-MALLINE SOVELLUKSEN PÄÄIKKUNAN LUOMISEEN
 # KÄÄNNETYSTÄ KÄYTTÖLIITTYMÄTIEDOSTOSTA (mainWindow_ui.py)
