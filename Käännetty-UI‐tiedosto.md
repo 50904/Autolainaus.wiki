@@ -65,3 +65,4 @@ Kun käyttäjä painaa hiiren painikkeita tai käyttää näppäimistöä syntyy
     def updatePrintedLabel(self):
         self.ui.tulostettuLabel.setText('Tulostettu')
 ``` 
+Esimerkissä käyttöliittymäelementin nimi on `tulostaPushButton` ja tapahtuma on `clicked` (hiiren 1-napin painallus). Se kutsuu metodia `updatePrintedLabel(self)`, joka muuttaa käyttöliittymässä olevan tekstin `tulostettuLabel` sisällöksi merkkijonon `'Tulostettu'`.
