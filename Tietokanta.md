@@ -17,7 +17,7 @@ Sovelluksen tietokannaksi on ennalta valittu **PostgreSQL**. joka on valmiiksi a
 Autolainaussovellusta varten on tehty moduuli `dbOperation.py`, joka mahdollistaa sovelluksen vaatimien tietokantaoperaatioiden tekemisen
 
 # Tietokannan palauttaminen
-PGAdmin
+Tämänhetkisessä PGAdmin-sovelluksessa on virhe, jonka takia sriptiä, jolla tietokanta luodaa ei voi suorittaa. Myöskään tietokannan varmuuskopiointi ei voi suoraan palauttaa. Tästä syystä tietokanta on luotava uudelleen graafisessa käyttöliittymästä käsin. Seuraavassa kuvassa on oikeat asetukset.
 
 ![pgAdmin4_ebGeNvievI](https://github.com/user-attachments/assets/fae71381-6460-4fd7-940b-5343c0bbf2a5)
 
