@@ -20,6 +20,7 @@ Autolainaussovellusta varten on tehty moduuli `dbOperation.py`, joka mahdollista
 PGAdmin
 
 ```
-![image](https://github.com/user-attachments/assets/bfc498e4-4167-43cd-8abc-5b475b92356c)
+![pgAdmin4_ebGeNvievI](https://github.com/user-attachments/assets/fae71381-6460-4fd7-940b-5343c0bbf2a5)
+
 
 ```
