@@ -19,8 +19,5 @@ Autolainaussovellusta varten on tehty moduuli `dbOperation.py`, joka mahdollista
 # Tietokannan palauttaminen
 PGAdmin
 
-```
 ![pgAdmin4_ebGeNvievI](https://github.com/user-attachments/assets/fae71381-6460-4fd7-940b-5343c0bbf2a5)
 
-
-```
