@@ -15,3 +15,11 @@ Sovelluksen tietokannaksi on ennalta valittu **PostgreSQL**. joka on valmiiksi a
 
 # Moduuli tietokannan käsittelyyn
 Autolainaussovellusta varten on tehty moduuli `dbOperation.py`, joka mahdollistaa sovelluksen vaatimien tietokantaoperaatioiden tekemisen
+
+# Tietokannan palauttaminen
+PGAdmin
+
+```
+![image](https://github.com/user-attachments/assets/bfc498e4-4167-43cd-8abc-5b475b92356c)
+
+```
