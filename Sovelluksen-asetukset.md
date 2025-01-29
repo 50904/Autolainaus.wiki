@@ -50,7 +50,7 @@ settingFile2.close() # Suljettava kirjoituksen jälkeen
 ```
 Koodikatkelmassa settings.txt-tiedosto avataan kirjoitustilaan (w). Tiedosto on tekstitiedosto (t). write()-metodilla suoritetaan tiedostoon kirjoittaminen ja jotta tiedostoa voitaisiin käsitellä uudelleen, esim. lukea, tiedosto suljetaan close()-metodilla. Avaus komennossa annettavat tilat ja tiedostomuotojen lyhenteet ilmenevät seuraavasta taulukosta:
 
-```
+```Python
 <html>
 <body>
 <!--StartFragment-->
