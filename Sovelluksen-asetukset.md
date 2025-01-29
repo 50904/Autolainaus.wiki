@@ -1,8 +1,7 @@
 Sovellusasetukset
 Ohjelman asetuksia ei tallenneta ohjelmakoodiin, vaan ne löytyvät erillisestä asetustiedostosta settings.json. Ohjelmaan luodaan oma lomake (sivu), jonka kautta asetukset syötetään. Ne muutetaan ohjelmallisesti Python-sanakirjaksi:
 
-```
-
+```Python
 asetuksetDict = {
     'server': 'autolaina.raseko.fi',
     'port': 5432,
@@ -10,7 +9,6 @@ asetuksetDict = {
     'userName': "postgres",
     'password': "Q2werty"
                  }
-
 ```
 Koodikatkelmassa on joitakin tietokantaan liittyviä asetuksia Python-sanakirjana. Kun tiedot tallennetaan levylle, JSON on kätevä esitystapa. Sanakirja voidaan muuntaa JSON-objektiksi json-kirjaston avulla komennolla asetuksetJson = json.dumps(asetuksetDict).
 
