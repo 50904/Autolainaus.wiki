@@ -13,3 +13,8 @@ Luodaan uusi resurssitiedosto (1), jonka jälkeen luodaan virtuaalinen alikansio
 
 Resurssitiedosto kannattaa sijoittaa projektin juurihakemistoon. Kuville voi määritellä oman kansion (`uiPictures`), jolloin juuren tiedostomäärä pysyy järkevänä. `Prefix / Path` on resurssitiedoston virtuaalinen kansio, joka mahdollistaa erilaisten resurssien ryhmittelyn. Kuvassa se on `pictures`. Työkalu luo juurihakemistoon tiedoston `userUiResources.qrc`. Käyttöliittymän kääntämisen jälkeen syntyy myös `userUiResources_rc.py`-tiedosto.
 
+Tämän jälkeen resurssitiedostosta voi valita kuvia ja kuvakkeita käyttöliittymän elementeille.
+
+![image](https://github.com/user-attachments/assets/4072cf17-721b-463a-879a-6cecec3b1e0c)
+
+
