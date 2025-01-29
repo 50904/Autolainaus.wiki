@@ -24,8 +24,9 @@ Ohjelmisto hyödyntää **PostgreSQL**-tietokantapalvelinta. Siinä on kaksi eri
 
 
 ![Riippuvuudet-Sovellukset drawio](https://github.com/user-attachments/assets/2c99fd47-f921-491f-be7c-cb96b8e195d7)
+> ❗ Korjaa kuvasta `lending.py` muotoon `user.py`
 
-1. Opiskelijan sovellus, joka mahdollistaa ainoastaan auton lainaamisen ja palauttamisen. Sen pääikkunan sisältö on määritelty tiedostossa `vechileLending.ui`. Python kielelle käännetty tiedosto on `vechileLending_ui.py ja varsinainen ohjelmatiedosto `vechileLending.py`
+1. Opiskelijan sovellus, joka mahdollistaa ainoastaan auton lainaamisen ja palauttamisen. Sen pääikkunan sisältö on määritelty tiedostossa `user.ui`. Python kielelle käännetty tiedosto on `user_ui.py ja varsinainen ohjelmatiedosto `user.py`
 2. Opettajan sovellus, joka mahdollistaa uusien opiskelijoiden ja autojen rekisteröinnin. Pääikkuna on `administrative.ui`. Python kielelle käännetty tiedosto on `administrative_ui.py` ja varsinainen ohjelmatiedosto `administrative.py`.
 
 Lisäksi sovellukset käyttävät yhteisiä moduuleita, jotka ilmenevät seuraavasta taulukosta:
