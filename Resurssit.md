@@ -9,3 +9,7 @@ Esimerkissä on `user.py` ohjelmaan liittyvä kansio `uiPictures` ja siinä olev
 
 ![chrome_onTC2cc5Et](https://github.com/user-attachments/assets/91e724be-0294-44fd-ba7e-1e23c6b613ee)
 
+Luodaan uusi resurssitiedosto (1), jonka jälkeen luodaan virtuaalinen alikansio eri tyyppisille resursseille (2). Tämän jälkeen lisätään varsinaiset kuvatiedostot (3).
+
+Resurssitiedosto kannattaa sijoittaa projektin juurihakemistoon. Kuville voi määritellä oman kansion (`uiPictures`), jolloin juuren tiedostomäärä pysyy järkevänä. `Prefix / Path` on resurssitiedoston virtuaalinen kansio, joka mahdollistaa erilaisten resurssien ryhmittelyn. Kuvassa se on `pictures`. Työkalu luo juurihakemistoon tiedoston `userUiResources.qrc`. Käyttöliittymän kääntämisen jälkeen syntyy myös `userUiResources_rc.py`-tiedosto.
+
