@@ -4,6 +4,11 @@ QtDesigner tuottaa **XML** (eXtensible Markup Language) tiedostoja, joissa on oh
 Ohjelmointikielet eivät kuitenkaan osaa suoraan käyttää niitä. PySide-projekteissa yleensä tehdään erillinen Python-tiedosto, 
 jossa XML-ohjeet ovat suoraan Python-muodossa. Ui-tiedosto voidaan muuntaa joko komennolla `Pyside-uic uitiedosto.ui -o pythontiedosto.py` tai asentamalla Visual Studio Codeen **Qt for Python**-laajennus, joka suorittaa konversion automaattisesti aina kun UI-tiedosto tallennetaan Qt Designer-ohjelmassa. Laajennus luo UI-tiedostosta `_ui.py` loppuisen tiedoston. Projektissa kannattaakin nimetä tiedostot esim. seuraavasti: UI-tiedostot `mainWindow.ui`, käännetty käyttöliittymätiedosto `mainWindow_ui.py` ja varsinainen ohjelmatiedosto `mainWindow.py`. Tällä tavoin tiedostojen nimet liittävät toisiinsa kuuluvat tiedostot yhteen.
 
+## Käännöstyökalut
+Komentorivityökalun lisäksi uusin QtDesigner mahdollistaa Python-koodin kopioimisen suoraan käyttöliittymän `Forms`-valikosta: `Form - View Python Code...`. Käännös voidaan myös automatisoida Visual Studio Coden Qt for python - laajennuksen avulla, joka myös lisää joitakin Qt:n ominaisuuksia intellisenseen.
+
+> :warning: VS Coden päivitysten jälkeen laajennus ei vältämättä toimi ilman editorin ja uudelleen käynnistämistä. Laajennus avaa seuraavan ikkunan käynnistyttyään.
+
 ## Varsinaisen sovelluksen ja käyttöliittymän yhdistäminen
 Jos alkuperäistä käyttöliittymää `mainWindow.ui` muokataan, kaikki käännettyyn käyttöliittymään `mainWindow_ui.py tehdyt muutokset menetetään. Tästä syystä kaikki oma koodi pitäisi kirjoittaa varsinaiseen ohjelmatiedostoon `mainWindow.py`. Seuraavassa esimerkissä on mallinne, jonka avulla voi yhdistää
 
