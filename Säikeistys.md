@@ -5,7 +5,7 @@ Windows-maailmassa käytettävät käsitteet
 
 * **Prosessi (process)** on ohjelman tekemä muistivaraus koneen keskusmuistissa, sitä ei suoriteta.
 * Säie on ohjelman osa jonka **prosessoriydin (core)** suorittaa.
-* Jokaisella ohjelmalla on vähintään yksi säie ns. **pääsäie (thread 0)**, vaikkei ohjelmointikielessä olisikaan säiestyksen tukea
+* Jokaisella ohjelmalla on vähintään yksi säie ns. **pääsäie (thread 0)**, vaikkei ohjelmointikielessä olisikaan säiestyksen tukea.
 * Jos pääsäikeissä tapahtuu virhe, koko ohjelma kaatuu.
 * Pääsäie voi käynnistää **alisäkeitä (subthread)**, joiden virheet eivät kaada pääsiettä.
 * Alisäikeitä luodaan yleensä tiedostonkäsittelyä, video- ja audiovirtaa (stream) varten.
