@@ -33,12 +33,14 @@ class MainWindow(QtWidgets.QMainWindow, Ui_MainWindow):
 
         # Kutsutaan käyttöliittymän muodostusmetodia setupUi
         self.ui.setupUi(self)
+        
+        # Muuttuja (ominaisuus) viimeeksi muokatun elementin nimen tallentamiseen
         self.lastEditedElementName = 'Ei mikään'
 
         # OHJELMOIDUT SIGNAALIT
         # ---------------------
 
-        # Kun tallennuspainiketta on klikattu, kutsutaan metodia 
+        # Kun OK-painiketta on klikattu, kutsutaan buttonPressSlot-metodia 
         self.ui.pushButton.clicked.connect(self.buttonPressSlot)
 
         # Kun Palauta-painiketta on klikattu siirrä ikkuna takaisin
@@ -54,29 +56,32 @@ class MainWindow(QtWidgets.QMainWindow, Ui_MainWindow):
     # OHJELMOIDUT SLOTIT
     # ------------------
 
-    # Muutetaan tulostettuLabel:n sisältö: teksti ja väri
-
+    # Tallennetaan elementin nimi 
     def setLastEditedElement(self):
         self.lastEditedElementName = 'firstNameLineEdit'
         
-
+    # Näytetään elementin nimi tilarivillä 
     def showLastElementName(self):
         message = f'viimeksi käytetty kenttä on {self.lastEditedElementName}'
         self.ui.statusbar.showMessage(message)
+
+        # Haetaan elementti nimen perusteella ja siirretään fokus siihen
         element = self.findChild(QtWidgets.QLineEdit, self.lastEditedElementName)
         element.setFocus()
-        
 
+    # Siirretään elementtejä kehyksen sisällä
     def buttonPressSlot(self):
         self.ui.statusbar.showMessage("Painoit sitten nappia...", 5000)
         self.ui.frame.move(300, 250)
         self.ui.label.move(100, 100)
+
+        # Luetaan pääikkunnan sisällön korkeus ja leveys
         height = self.ui.centralwidget.height()
         width = self.ui.centralwidget.width()
         message = f'ikkunan korkeus on {height} ja leveys {width}'
         self.ui.statusbar.showMessage(message, 5000)
 
-
+    # 
     def resetPositions(self):
         self.ui.frame.move(0,0)
         self.ui.label.move(0,10)
