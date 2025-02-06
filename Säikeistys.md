@@ -82,30 +82,7 @@ window.show()
 
 # Käynnistetään sovellus ja tapahtumienkäsittelijä
 app.exec()
-
-    
-Pages 12
-Find a page…
-[Home](https://github.com/TiViOpetus/Autolainaus/wiki)
-[Käyttöliittymän automatisointia](https://github.com/TiViOpetus/Autolainaus/wiki/K%C3%A4ytt%C3%B6liittym%C3%A4n-automatisointia)
-[Käännetty UI‐tiedosto](https://github.com/TiViOpetus/Autolainaus/wiki/K%C3%A4%C3%A4nnetty-UI%E2%80%90tiedosto)
-[Resurssit](https://github.com/TiViOpetus/Autolainaus/wiki/Resurssit)
-[Salauskirjasto](https://github.com/TiViOpetus/Autolainaus/wiki/Salauskirjasto)
-[Signal‐Slot](https://github.com/TiViOpetus/Autolainaus/wiki/Signal%E2%80%90Slot)
-[Sovelluksen asetukset](https://github.com/TiViOpetus/Autolainaus/wiki/Sovelluksen-asetukset)
-[SQL‐injektio](https://github.com/TiViOpetus/Autolainaus/wiki/SQL%E2%80%90injektio)
-[Säikeistys](https://github.com/TiViOpetus/Autolainaus/wiki/S%C3%A4ikeistys)
-[Säikeistys](https://github.com/TiViOpetus/Autolainaus/wiki/S%C3%A4ikeistys#s%C3%A4ikeistys)
-[QThread-säikeistys](https://github.com/TiViOpetus/Autolainaus/wiki/S%C3%A4ikeistys#qthread-s%C3%A4ikeistys)
-[Testaus](https://github.com/TiViOpetus/Autolainaus/wiki/Testaus)
-[Tietokanta](https://github.com/TiViOpetus/Autolainaus/wiki/Tietokanta)
-[Virheenkäsittely](https://github.com/TiViOpetus/Autolainaus/wiki/Virheenk%C3%A4sittely)
-Clone this wiki locally
-https://github.com/TiViOpetus/Autolainaus.wiki.git
-Footer
-© 2025 GitHub, Inc.
-Footer navigation
-[Terms](https://docs.github.com/site-policy/github-terms/github-terms-of-service)
-[Privacy](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)
-[Sec](https://github.com/security)
 ```
+    
+Python-säikeistys
+Itse ohjelmointikieli sisältää säikeistyksen. Sitä voi käyttää suoraan tai säievarantoa hyödyntämällä. Seuraavassa esimerkissä on luotu säie, jota suoritetaan varsinaisen pääsäikeen rinnalla:
