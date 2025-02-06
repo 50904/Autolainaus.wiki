@@ -126,3 +126,4 @@ if __name__ == "__main__":
     thread1.join() # Odotetaan kunnes säikeen suoritus päättyy
     print('Valmis')
 ```
+Jos ei ole varmuutta säikeen suorituksen onnistumisesta, säikeen valmistusmisen odottamiseen voidaan määritellä aikakatkaisu (timeout) sekunteina, esim. thread1.join(30), jolloin valmistumista odotetaan enintään 30 sekuntia. Jos säie ei valmistu siihen mennessä pääsäikeen suoritusta jatketaan.
