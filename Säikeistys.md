@@ -86,3 +86,22 @@ app.exec()
     
 Python-säikeistys
 Itse ohjelmointikieli sisältää säikeistyksen. Sitä voi käyttää suoraan tai säievarantoa hyödyntämällä. Seuraavassa esimerkissä on luotu säie, jota suoritetaan varsinaisen pääsäikeen rinnalla:
+
+```Python
+# PYTHONIN PERUSSÄIKEISTYS
+# ========================
+
+import threading # Säikeistyksen tuki
+import time
+
+def longLastingFucntion(parameter):
+    time.sleep(10) # Odotetaan 10 sekuntia
+    print(parameter)
+
+if __name__ == "__main__":
+
+    # Luodaan säie, joka kutsuu longLastingFunktiota, funktion argumentit annetaan monikkona, vaikka niitä on vain yksi -> args=('hippopotamus',)
+    thread1 = threading.Thread(target=longLastingFucntion, args=('Hippopotamus',))
+    thread1.start()
+    print('Valmis')
+```
