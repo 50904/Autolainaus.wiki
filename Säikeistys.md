@@ -105,3 +105,7 @@ if __name__ == "__main__":
     thread1.start()
     print('Valmis')
 ```
+
+Ohjelma tulostaa ensin valmis, koska pääsäiettä suoritetaan samalla kun thread1-säikeen suoritus on edelleen käynnissä
+
+Jos halutaan, että pääsäie odottaa alisäikeen valmistumista käytetään join()-funktiota:
