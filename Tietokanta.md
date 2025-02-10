@@ -163,3 +163,33 @@ Footer navigation
 [Contact](https://support.github.com/?tags=dotcom-footer)
 Manage cookies
 ```
+
+Näkymät
+Näkymät ovat tietokantaan pysyvästi tallennettuja kyselyitä. Ne näkyvät psycopg2-kirjastolle samalla tavalla kuin taulutkin. Niistä voidaan lukea tarvittavat tiedot käyttöliittymään. Niiden avulla ei voi kuitenkaan tehdä suoraan tallennuksia tietokantaan. Seuraavat kyselyt tuottavat tiedot ajossa ja vapaana olevista autoista:
+
+```sql
+- Ajossa olevat autot: palautus-sarake on tyhjä
+ SELECT rekisterinumero
+   FROM lainaus
+  WHERE palautus IS NULL
+  ORDER BY rekisterinumero;
+```
+Edellisen kyselyn perusteella tehdään näkymä ajossa:
+
+```sql
+CREATE VIEW public.ajossa AS
+ SELECT rekisterinumero
+   FROM lainaus
+  WHERE palautus IS NULL
+  ORDER BY rekisterinumero;
+```
+
+```sql
+-- Vapaana olevien autojen rekisterinumerot alikyselyllä selvitettynä
+SELECT rekisterinumero FROM public.auto
+	WHERE rekisterinumero NOT IN (
+		SELECT rekisterinumero
+			FROM public.ajossa
+	)
+	ORDER BY rekisterinumero ASC 
+```
