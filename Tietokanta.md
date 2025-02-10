@@ -193,3 +193,5 @@ SELECT rekisterinumero FROM public.auto
 	)
 	ORDER BY rekisterinumero ASC 
 ```
+
+Tämä alikysely on taas tallennettu nimellä public.vapaana
