@@ -21,3 +21,17 @@ Tämänhetkisessä PGAdmin-sovelluksessa on virhe, jonka takia sriptiä, jolla t
 
 ![pgAdmin4_ebGeNvievI](https://github.com/user-attachments/assets/fae71381-6460-4fd7-940b-5343c0bbf2a5)
 
+Graafinen käyttöliittymä luo seuraavan skriptin tietokannan luomiseksi:
+
+```sql
+CREATE DATABASE autolainaus
+    WITH
+    OWNER = postgres
+    TEMPLATE = template0
+    ENCODING = 'WIN1252'
+    LC_COLLATE = 'Finnish_Finland.1252'
+    LC_CTYPE = 'Finnish_Finland.1252'
+    LOCALE_PROVIDER = 'libc'
+    CONNECTION LIMIT = -1
+    IS_TEMPLATE = False;
+```
