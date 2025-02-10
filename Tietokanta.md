@@ -117,3 +117,49 @@ ON DELETE NO ACTION
 ON UPDATE NO ACTION
 NOT DEFERRABLE;
 ```
+Testaamisessa tarvittavan datan voi lisätä seuraavalla skriptillä:
+
+```sql
+--Database example data
+
+INSERT INTO public.ryhma (ryhma, vastuuhenkilo) VALUES ('Auto22', 'Sami Nikkilä');
+INSERT INTO public.ryhma (ryhma, vastuuhenkilo) VALUES ('Autosähkö24', 'Marko Hahto');
+INSERT INTO public.ryhma (ryhma, vastuuhenkilo) VALUES ('Auto23A', 'Harri Kauppi');
+
+INSERT INTO public.auto (rekisterinumero, merkki, malli, vuosimalli, henkilomaara) VALUES ('XSE-778', 'Toyota', 'bz4x', '2024', 5);
+INSERT INTO public.auto (rekisterinumero, merkki, malli, vuosimalli, henkilomaara) VALUES ('AM-15', 'Renault', 'Megane', '2022', 5);
+
+INSERT INTO public.lainaaja (hetu, sahkoposti, etunimi, sukunimi, ryhma, ajokorttiluokka) VALUES ('130728-478N', '12345@edu.raseko.fi', 'Jakke', 'Jäynä', 'Auto22', 'AB');
+INSERT INTO public.lainaaja (hetu, sahkoposti, etunimi, sukunimi, ryhma, ajokorttiluokka) VALUES ('160201A145X', '55577@edu.raseko.fi', 'Jonne', 'Janttari', 'Auto22', 'A2');
+INSERT INTO public.lainaaja (hetu, sahkoposti, etunimi, sukunimi, ryhma, ajokorttiluokka) VALUES ('181203A543R', '65643@edu.raseko.fi', 'Tuittu', 'Kiukkunen', 'Autosähkö24', 'ABEC');
+INSERT INTO public.lainaaja (hetu, sahkoposti, etunimi, sukunimi, ryhma, ajokorttiluokka) VALUES ('150498-169A', '32323@edu.raseko.fi', 'Herman', 'Hoikka', 'Auto22', 'ABD');
+Pages 12
+Find a page…
+[Home](https://github.com/TiViOpetus/Autolainaus/wiki)
+[Käyttöliittymän automatisointia](https://github.com/TiViOpetus/Autolainaus/wiki/K%C3%A4ytt%C3%B6liittym%C3%A4n-automatisointia)
+[Käännetty UI‐tiedosto](https://github.com/TiViOpetus/Autolainaus/wiki/K%C3%A4%C3%A4nnetty-UI%E2%80%90tiedosto)
+[Resurssit](https://github.com/TiViOpetus/Autolainaus/wiki/Resurssit)
+[Salauskirjasto](https://github.com/TiViOpetus/Autolainaus/wiki/Salauskirjasto)
+[Signal‐Slot](https://github.com/TiViOpetus/Autolainaus/wiki/Signal%E2%80%90Slot)
+[Sovelluksen asetukset](https://github.com/TiViOpetus/Autolainaus/wiki/Sovelluksen-asetukset)
+[SQL‐injektio](https://github.com/TiViOpetus/Autolainaus/wiki/SQL%E2%80%90injektio)
+[Säikeistys](https://github.com/TiViOpetus/Autolainaus/wiki/S%C3%A4ikeistys)
+[Testaus](https://github.com/TiViOpetus/Autolainaus/wiki/Testaus)
+[Tietokanta](https://github.com/TiViOpetus/Autolainaus/wiki/Tietokanta)
+[Käsitemalli](https://github.com/TiViOpetus/Autolainaus/wiki/Tietokanta#k%C3%A4sitemalli)
+[Tietokannan hallintajärjestelmä](https://github.com/TiViOpetus/Autolainaus/wiki/Tietokanta#tietokannan-hallintaj%C3%A4rjestelm%C3%A4)
+[Tietokannan palautus](https://github.com/TiViOpetus/Autolainaus/wiki/Tietokanta#tietokannan-palautus)
+[Virheenkäsittely](https://github.com/TiViOpetus/Autolainaus/wiki/Virheenk%C3%A4sittely)
+Clone this wiki locally
+https://github.com/TiViOpetus/Autolainaus.wiki.git
+Footer
+© 2025 GitHub, Inc.
+Footer navigation
+[Terms](https://docs.github.com/site-policy/github-terms/github-terms-of-service)
+[Privacy](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)
+[Security](https://github.com/security)
+[Status](https://www.githubstatus.com/)
+[Docs](https://docs.github.com/)
+[Contact](https://support.github.com/?tags=dotcom-footer)
+Manage cookies
+```
