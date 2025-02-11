@@ -22,7 +22,7 @@ def agent(self):
     argument1 = 'value1'
     argument2 = value2
     self.updateSomthing(argument1, argument2)
-...python
+```python
 self.ui.pushButton.clicked.connect(self.updateSomething('value1', 'value2')
 def updateSomething(self, argument1, argument2)
 ```
