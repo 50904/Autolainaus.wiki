@@ -17,7 +17,7 @@ Korjauksena voidaan käyttää joko erillistä välittäjämetodia (agent) tai a
 ```python
 # Signaalin määritys
 self.ui.pushButton.clicked.connect(self.updateSomething('value1', 'value2')
-...
+```
 def agent(self):
     argument1 = 'value1'
     argument2 = value2
