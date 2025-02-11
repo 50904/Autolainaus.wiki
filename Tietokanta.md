@@ -203,3 +203,12 @@ SELECT ajossa.rekisterinumero, merkki, malli, henkilomaara
 FROM public.ajossa, public.auto
 WHERE ajossa.rekisterinumero = auto.rekisterinumero;
 ```
+Edellisessä esimerkissä on käytetty perinteistä WHERE-ehtoa. Nykyaikaisempi tapa on käyttää ns. liitosehtoja (join):
+
+```sql
+-- Sisäliitos INNER JOIN liittää taulun ja näkymän toisiinsa oikealla talvalla
+-- rekisterinumero-sarake löytyy molemmista, joten sen yhteydessä on näkymän nimi
+-- merkki, malli ja henkilomaara on vain autotaulussa, jolloin taulun nimeä ei tarvita
+SELECT ajossa.rekisterinumero, merkki, malli, henkilomaara
+FROM public.ajossa INNER JOIN public.auto ON ajossa.rekisterinumero = auto.rekisterinumero; 
+```
