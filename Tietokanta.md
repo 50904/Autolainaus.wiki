@@ -215,12 +215,12 @@ FROM public.ajossa INNER JOIN public.auto ON ajossa.rekisterinumero = auto.rekis
 ### Liitotyypit
 Tauluja ja näkymiä voidaan liittää eri tavoin toisiinsa. Tietokantapalvelimesta riippuen käytettävissä on seuraavat liitokset:
 
-* INNER JOIN ne rivit valitaan, joissa molempien taulujen vastinkentissä on sama arvo
-* LEFT OUTER JOIN vasemmanpuoleisesta taulusta valitaan kaikki rivit ja oikeanpuoleisesta vain ne rivit, joissa arvo on sama
-* RIGHT OUTER JOIN  oikeanpuoleisesta taulusta valitaan kaikki rivit ja vasemmanpuoleisesta vain ne rivit, joissa arvo on sama
-* FULL OUTER JOIN molemmista tauluista valitaan kaikki rivit
-* NATURAL JOIN yhdistää taulut kuten INNER JOIN, mutta sarakenimiä ei määritellä erikseen, ei suositeltava tapa, eikä tuettu kaikki palvelimissa
-* CROSS JOIN tulosjoukossa vasemman taulun rivimäärä x oikean taulun rivimäärä tuloksia -> puutaheinää
+* `INNER JOIN` ne rivit valitaan, joissa molempien taulujen vastinkentissä on sama arvo
+* `LEFT OUTER JOIN` vasemmanpuoleisesta taulusta valitaan kaikki rivit ja oikeanpuoleisesta vain ne rivit, joissa arvo on sama
+* `RIGHT OUTER JOIN`  oikeanpuoleisesta taulusta valitaan kaikki rivit ja vasemmanpuoleisesta vain ne rivit, joissa arvo on sama
+* `FULL OUTER JOIN` molemmista tauluista valitaan kaikki rivit
+* `NATURAL JOIN` yhdistää taulut kuten INNER JOIN, mutta sarakenimiä ei määritellä erikseen, ei suositeltava tapa, eikä tuettu kaikki palvelimissa
+* `CROSS JOIN` tulosjoukossa vasemman taulun rivimäärä x oikean taulun rivimäärä tuloksia -> puutaheinää
 
 Seuraavassa esimerkissä on vasen ulkoliitos, jolla saadaan kaikki opiskelijat ja heidän palauttomattomat lainauksensa:
 
