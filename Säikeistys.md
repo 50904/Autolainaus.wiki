@@ -127,3 +127,18 @@ if __name__ == "__main__":
     print('Valmis')
 ```
 Jos ei ole varmuutta säikeen suorituksen onnistumisesta, säikeen valmistusmisen odottamiseen voidaan määritellä aikakatkaisu (timeout) sekunteina, esim. thread1.join(30), jolloin valmistumista odotetaan enintään 30 sekuntia. Jos säie ei valmistu siihen mennessä pääsäikeen suoritusta jatketaan.
+
+Edellisessä esimerkissä käyttöliittymät ovat yksinkertaisia ja niiden aijoituksessa ei ole ongelmia. PySide6:n `@Slot()`-dekoraattorin kanssa saattaa joutua käyttämään perinteistä `lambda`-välittäjäfunktiota ja luoda säievaranto käyttämällä `globalInstance()-metodia, kuten seuraavassa esimerkissä on tehty
+
+```python
+class MainWindow(QtWidgets.QMainWindow, Ui_MainWindow):
+    """A class for creating a main window for the application"""
+    
+    # Määritellään olionmuodostin ja kutsutaan yliluokkien muodostimia
+    def __init__(self):
+        super().__init__()
+
+        # Luodaan säikeistystä varten uusi säievaranto
+        self.threadPool = QThreadPool().globalInstance()
+
+```
