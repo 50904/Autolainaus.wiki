@@ -252,3 +252,4 @@ SELECT rekisterinumero
 	FROM public.lainaus
 	WHERE palautus IS NULL;
 ```
+Edellisessä koodissa luodaan vapaina olevien rekisterinumeroiden joukko näkymää varten.
