@@ -142,3 +142,18 @@ class MainWindow(QtWidgets.QMainWindow, Ui_MainWindow):
         self.threadPool = QThreadPool().globalInstance()
 
 ```
+```python
+ # OHJELMOIDUT SLOTIT
+    # ------------------
+    
+    # Soita parametrina annettu äänitiedosto (työfunktio)
+    @Slot(str)
+    def playSoundFile(self, soundFileName):
+        fileAndPath = 'sounds\\' + soundFileName
+        sound.playWav(fileAndPath)
+    
+    # Säikeen käynnistävä funktio 
+    @Slot(str)
+    def playSoundInTread(self, soundFileName):
+        self.threadPool.start(lambda: self.playSoundFile(soundFileName))
+```
